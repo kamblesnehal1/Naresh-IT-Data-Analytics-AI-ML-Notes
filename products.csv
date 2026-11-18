@@ -1,0 +1,21 @@
+product_id,product_name,product_category,unit_price,product_status
+PROD001,Residential Electricity,Utilities,1557.02,Active
+PROD002,Commercial Electricity,Utilities,11655.31,Active
+PROD003,Residential Water,Utilities,1677.0,Active
+PROD004,Commercial Water,Utilities,2948.16,Active
+PROD005,Healthcare Membership,Healthcare,4018.94,Active
+PROD006,Diagnostic Package,Healthcare,2214.87,Active
+PROD007,Health Insurance Premium,Insurance,14162.65,Active
+PROD008,Life Insurance Premium,Insurance,12535.56,Inactive
+PROD009,Bank Account Service Fee,Banking,1556.85,Active
+PROD010,Payment Processing Fee,Banking,1139.48,Active
+PROD011,Loan Processing Fee,Banking,937.42,Active
+PROD012,Municipal Property Tax,Public Sector,20052.73,Active
+PROD013,Water Tax,Public Sector,3903.76,Active
+PROD014,Business Support Plan,Enterprise Services,6238.39,Inactive
+PROD015,Customer Care Subscription,Enterprise Services,660.55,Active
+PROD016,Data Connectivity Plan,Telecom,2777.59,Active
+PROD017,Broadband Service,Telecom,1283.85,Active
+PROD018,Premium Support Service,Enterprise Services,3888.34,Active
+PROD019,Cloud Usage Service,Enterprise Services,3624.24,Active
+PROD020,Annual Maintenance Plan,Enterprise Services,11988.61,Inactive

@@ -1,0 +1,501 @@
+Customer ID,Customer Name,Customer Type,City,Invoice ID,Invoice Date,Due Date,Product or Service,Quantity,Unit Price,Invoice Amount,Amount Paid,Balance Due,Payment Status,Invoice Status
+C0001,Meera Singh,Government,Delhi,INV00001,2026-10-13,2026-11-12,Insurance Premium,2,10354.43,23703.36,23703.36,0.0,Paid,Paid
+C0002,Pooja Reddy,Individual,Pune,INV00002,2026-01-15,2026-02-14,Business Utility Plan,1,4739.07,4976.02,2299.49,2676.53,Partly Paid,Overdue
+C0003,Karan Chavan,Individual,Chennai,INV00003,2026-07-08,2026-08-07,Customer Support Plan,4,562.13,2360.95,2360.95,0.0,Paid,Paid
+C0004,Rohan Deshmukh,Individual,Nagpur,INV00004,2025-06-14,2025-07-14,Municipal Tax,2,3805.16,8980.18,8980.18,0.0,Paid,Paid
+C0005,Sana Kulkarni,Individual,Bengaluru,INV00005,2026-08-18,2026-09-17,Water Service,1,1230.22,1308.96,1308.96,0.0,Paid,Paid
+C0006,Kabir Singh,Business,Chennai,INV00006,2026-04-08,2026-05-08,Business Utility Plan,1,14938.11,16228.77,16228.77,0.0,Paid,Paid
+C0007,Rohan Mehta,Government,Nagpur,INV00007,2025-01-03,2025-02-02,Customer Support Plan,1,1170.6,1167.67,456.77,710.9,Partly Paid,Overdue
+C0008,Dev Deshmukh,Individual,Nashik,INV00008,2026-10-04,2026-11-03,Municipal Tax,5,6547.86,38632.37,0.0,38632.37,Unpaid,Unpaid
+C0009,Sana Deshmukh,Individual,Mumbai,INV00009,2025-06-28,2025-07-28,Business Utility Plan,1,4918.62,5803.97,5803.97,0.0,Paid,Paid
+C0010,Sana Singh,Individual,Pune,INV00010,2025-12-21,2026-01-20,Customer Support Plan,3,925.78,2916.21,2916.21,0.0,Paid,Paid
+C0011,Rohan Chavan,Business,Nagpur,INV00011,2025-02-28,2025-03-30,Insurance Premium,1,10459.73,10982.72,10982.72,0.0,Paid,Paid
+C0012,Meera Nair,Individual,Chennai,INV00012,2026-10-23,2026-11-22,Healthcare Plan,1,7017.61,7147.43,7147.43,0.0,Paid,Paid
+C0013,Pooja More,Individual,Bengaluru,INV00013,2026-01-10,2026-02-09,Healthcare Plan,1,5890.58,6399.52,4541.13,1858.39,Partly Paid,Overdue
+C0014,Diya Joshi,Government,Hyderabad,INV00014,2025-05-23,2025-06-22,Electricity Service,2,3583.84,8027.8,4706.82,3320.98,Partly Paid,Overdue
+C0015,Tara Singh,Business,Delhi,INV00015,2025-05-22,2025-06-21,Healthcare Plan,1,1939.75,2036.74,2036.74,0.0,Paid,Paid
+C0016,Aditi Joshi,Individual,Mumbai,INV00016,2025-10-16,2025-11-15,Healthcare Plan,1,5401.54,6049.72,6049.72,0.0,Paid,Paid
+C0017,Sana Mehta,Individual,Nashik,INV00017,2026-01-22,2026-02-21,Banking Service Fee,4,1937.24,9143.77,6623.03,2520.74,Partly Paid,Overdue
+C0018,Isha Sharma,Business,Nagpur,INV00018,2025-03-07,2025-04-06,Business Utility Plan,5,9803.31,54898.54,0.0,54898.54,Unpaid,Overdue
+C0019,Dev Pawar,Government,Pune,INV00019,2025-09-08,2025-10-08,Business Utility Plan,1,6712.94,7921.27,0.0,7921.27,Unpaid,Overdue
+C0020,Sameer Deshmukh,Government,Pune,INV00020,2026-06-05,2026-07-05,Municipal Tax,3,2722.97,9157.34,0.0,9157.34,Unpaid,Overdue
+C0021,Vivaan Kulkarni,Government,Chennai,INV00021,2025-07-26,2025-08-25,Municipal Tax,1,2772.21,2823.49,0.0,2823.49,Unpaid,Overdue
+C0022,Rohan Chavan,Government,Pune,INV00022,2026-10-23,2026-11-22,Customer Support Plan,2,1124.4,2443.1,2443.1,0.0,Paid,Paid
+C0023,Aarav Patil,Government,Delhi,INV00023,2025-02-13,2025-03-15,Banking Service Fee,1,1849.19,2116.58,2116.58,0.0,Paid,Paid
+C0024,Sana Nair,Business,Chennai,INV00024,2026-05-14,2026-06-13,Banking Service Fee,4,2312.27,9711.53,9711.53,0.0,Paid,Paid
+C0025,Sameer Shah,Government,Bengaluru,INV00025,2026-04-06,2026-05-06,Insurance Premium,1,6552.6,7118.74,7118.74,0.0,Paid,Paid
+C0026,Priya Sharma,Individual,Chennai,INV00026,2025-07-26,2025-08-25,Insurance Premium,2,9022.38,21292.82,21292.82,0.0,Paid,Paid
+C0027,Pooja Khan,Government,Delhi,INV00027,2026-04-19,2026-05-19,Water Service,1,1481.91,1748.65,1748.65,0.0,Paid,Paid
+C0028,Tara Iyer,Business,Mumbai,INV00028,2025-01-30,2025-03-01,Municipal Tax,3,2376.28,8412.03,8412.03,0.0,Paid,Paid
+C0029,Sana Gupta,Government,Delhi,INV00029,2025-06-10,2025-07-10,Business Utility Plan,2,7820.2,17902.0,10772.61,7129.39,Partly Paid,Overdue
+C0030,Priya Gupta,Individual,Bengaluru,INV00030,2025-08-09,2025-09-08,Electricity Service,1,4146.95,4354.3,4354.3,0.0,Paid,Paid
+C0031,Tara Patil,Business,Nagpur,INV00031,2026-04-06,2026-05-06,Banking Service Fee,1,2371.42,2489.99,0.0,2489.99,Unpaid,Overdue
+C0032,Vivaan Chavan,Business,Pune,INV00032,2026-01-14,2026-02-13,Healthcare Plan,1,5652.11,6469.41,0.0,6469.41,Unpaid,Overdue
+C0033,Diya Iyer,Business,Delhi,INV00033,2026-07-20,2026-08-19,Banking Service Fee,1,1564.76,1664.9,0.0,1664.9,Unpaid,Overdue
+C0034,Aarav Kulkarni,Individual,Delhi,INV00034,2025-07-12,2025-08-11,Healthcare Plan,1,5079.38,5693.98,5693.98,0.0,Paid,Paid
+C0035,Sameer More,Government,Chennai,INV00035,2025-06-06,2025-07-06,Insurance Premium,1,5207.83,6145.24,4511.15,1634.09,Partly Paid,Overdue
+C0036,Rohan Kulkarni,Individual,Mumbai,INV00036,2025-07-14,2025-08-13,Municipal Tax,1,2984.7,3133.93,1144.35,1989.58,Partly Paid,Overdue
+C0037,Priya Mehta,Individual,Mumbai,INV00037,2025-08-27,2025-09-26,Municipal Tax,3,2352.71,8328.59,8328.59,0.0,Paid,Paid
+C0038,Pooja Singh,Individual,Chennai,INV00038,2025-08-13,2025-09-12,Banking Service Fee,3,389.05,1377.24,1377.24,0.0,Paid,Paid
+C0039,Meera Sharma,Government,Chennai,INV00039,2026-05-21,2026-06-20,Customer Support Plan,1,1609.87,1639.65,0.0,1639.65,Unpaid,Overdue
+C0040,Isha Iyer,Government,Mumbai,INV00040,2025-11-14,2025-12-14,Business Utility Plan,1,14302.01,15017.11,0.0,15017.11,Unpaid,Overdue
+C0041,Meera Gupta,Government,Pune,INV00041,2026-01-21,2026-02-20,Healthcare Plan,1,8460.23,9483.92,0.0,9483.92,Unpaid,Overdue
+C0042,Vivaan Reddy,Government,Hyderabad,INV00042,2026-04-06,2026-05-06,Municipal Tax,1,2287.2,2281.48,2281.48,0.0,Paid,Paid
+C0043,Rahul Joshi,Individual,Delhi,INV00043,2026-08-18,2026-09-17,Electricity Service,4,3830.28,16087.18,0.0,16087.18,Unpaid,Overdue
+C0044,Pooja Shah,Government,Hyderabad,INV00044,2025-05-06,2025-06-05,Healthcare Plan,1,6365.17,7135.35,7135.35,0.0,Paid,Paid
+C0045,Sameer Iyer,Government,Bengaluru,INV00045,2025-09-17,2025-10-17,Healthcare Plan,2,7651.26,17138.82,17138.82,0.0,Paid,Paid
+C0046,Isha Chavan,Individual,Pune,INV00046,2025-12-11,2026-01-10,Customer Support Plan,5,822.68,4853.81,4853.81,0.0,Paid,Paid
+C0047,Meera Nair,Individual,Delhi,INV00047,2025-02-03,2025-03-05,Electricity Service,5,3489.55,18564.4,14825.34,3739.06,Partly Paid,Overdue
+C0048,Vivaan More,Individual,Nagpur,INV00048,2025-02-26,2025-03-28,Electricity Service,1,4623.78,5178.63,5178.63,0.0,Paid,Paid
+C0049,Rahul Nair,Government,Nagpur,INV00049,2026-09-05,2026-10-05,Water Service,5,698.83,3913.45,2506.78,1406.67,Partly Paid,Overdue
+C0050,Aditi Deshmukh,Individual,Chennai,INV00050,2025-03-21,2025-04-20,Insurance Premium,1,8153.56,9131.99,9131.99,0.0,Paid,Paid
+C0051,Dev Khan,Government,Bengaluru,INV00051,2026-06-11,2026-07-11,Banking Service Fee,1,1394.65,1420.45,1420.45,0.0,Paid,Paid
+C0052,Neha Shah,Individual,Bengaluru,INV00052,2025-05-25,2025-06-24,Insurance Premium,1,4255.71,4334.44,4334.44,0.0,Paid,Paid
+C0053,Dev Sharma,Government,Bengaluru,INV00053,2026-09-01,2026-10-01,Customer Support Plan,2,1100.88,2342.67,2342.67,0.0,Paid,Paid
+C0054,Aarav Shah,Individual,Chennai,INV00054,2026-02-16,2026-03-18,Customer Support Plan,4,1307.1,5861.04,5861.04,0.0,Paid,Paid
+C0055,Sana Sharma,Government,Nagpur,INV00055,2025-08-15,2025-09-14,Water Service,1,1107.69,1163.07,0.0,1163.07,Unpaid,Overdue
+C0056,Neha Pawar,Business,Bengaluru,INV00056,2025-02-19,2025-03-21,Customer Support Plan,1,682.61,805.48,805.48,0.0,Paid,Paid
+C0057,Kabir Reddy,Government,Mumbai,INV00057,2025-06-20,2025-07-20,Water Service,4,959.16,4028.47,1309.01,2719.46,Partly Paid,Overdue
+C0058,Aarav Kulkarni,Individual,Bengaluru,INV00058,2026-09-06,2026-10-06,Water Service,1,606.43,679.81,467.38,212.43,Partly Paid,Overdue
+C0059,Priya Khan,Business,Chennai,INV00059,2026-03-04,2026-04-03,Electricity Service,3,2742.91,9418.61,9418.61,0.0,Paid,Paid
+C0060,Isha Kulkarni,Business,Nagpur,INV00060,2025-09-26,2025-10-26,Healthcare Plan,1,3858.7,4416.67,4416.67,0.0,Paid,Paid
+C0061,Diya Patil,Individual,Hyderabad,INV00061,2026-08-22,2026-09-21,Water Service,2,818.43,1931.49,1931.49,0.0,Paid,Paid
+C0062,Diya Nair,Individual,Hyderabad,INV00062,2026-03-30,2026-04-29,Banking Service Fee,1,1123.18,1285.59,741.3,544.29,Partly Paid,Overdue
+C0063,Sameer Iyer,Government,Chennai,INV00063,2025-07-23,2025-08-22,Electricity Service,2,3317.68,7060.02,7060.02,0.0,Paid,Paid
+C0064,Aarav Singh,Government,Bengaluru,INV00064,2025-06-16,2025-07-16,Electricity Service,1,1464.05,1537.25,520.06,1017.19,Partly Paid,Overdue
+C0065,Aditi Reddy,Government,Chennai,INV00065,2026-06-26,2026-07-26,Business Utility Plan,1,6361.24,6345.34,3096.98,3248.36,Partly Paid,Overdue
+C0066,Neha Shah,Government,Nashik,INV00066,2025-10-22,2025-11-21,Water Service,1,680.61,762.28,528.01,234.27,Partly Paid,Overdue
+C0067,Meera Nair,Individual,Hyderabad,INV00067,2025-10-01,2025-10-31,Banking Service Fee,5,2465.72,12945.03,0.0,12945.03,Unpaid,Overdue
+C0068,Vivaan Nair,Individual,Nagpur,INV00068,2026-06-11,2026-07-11,Banking Service Fee,1,1741.08,1891.51,712.97,1178.54,Partly Paid,Overdue
+C0069,Kabir Nair,Individual,Nashik,INV00069,2025-01-05,2025-02-04,Water Service,1,1045.11,1064.45,1064.45,0.0,Paid,Paid
+C0070,Neha Deshmukh,Individual,Hyderabad,INV00070,2026-04-02,2026-05-02,Insurance Premium,2,9552.43,19057.1,19057.1,0.0,Paid,Paid
+C0071,Aarav Singh,Business,Nagpur,INV00071,2026-10-03,2026-11-02,Municipal Tax,4,2444.05,10265.01,10265.01,0.0,Paid,Paid
+C0072,Rahul Iyer,Government,Nashik,INV00072,2025-04-04,2025-05-04,Insurance Premium,5,9726.12,54466.27,54466.27,0.0,Paid,Paid
+C0073,Rahul Iyer,Government,Pune,INV00073,2025-02-13,2025-03-15,Electricity Service,1,1961.91,1957.0,0.0,1957.0,Unpaid,Overdue
+C0074,Neha Mehta,Government,Bengaluru,INV00074,2025-04-10,2025-05-10,Healthcare Plan,4,3605.31,16151.79,16151.79,0.0,Paid,Paid
+C0075,Priya Nair,Business,Pune,INV00075,2025-09-07,2025-10-07,Insurance Premium,1,3890.62,3962.6,0.0,3962.6,Unpaid,Overdue
+C0076,Rohan Chavan,Business,Nashik,INV00076,2025-07-11,2025-08-10,Customer Support Plan,1,1632.52,1662.72,0.0,1662.72,Unpaid,Overdue
+C0077,Nikhil More,Individual,Mumbai,INV00077,2026-09-24,2026-10-24,Electricity Service,4,3948.95,18639.04,18639.04,0.0,Paid,Paid
+C0078,Aarav Kulkarni,Business,Mumbai,INV00078,2026-08-11,2026-09-10,Business Utility Plan,1,14804.44,16083.55,16083.55,0.0,Paid,Paid
+C0079,Arjun Mehta,Government,Hyderabad,INV00079,2026-10-17,2026-11-16,Banking Service Fee,1,451.37,473.94,0.0,473.94,Unpaid,Unpaid
+C0080,Neha Gupta,Business,Delhi,INV00080,2026-07-05,2026-08-04,Water Service,1,1183.18,1242.34,910.75,331.59,Partly Paid,Overdue
+C0081,Aditi Pawar,Business,Hyderabad,INV00081,2026-06-12,2026-07-12,Banking Service Fee,4,1512.89,6354.14,2473.21,3880.93,Partly Paid,Overdue
+C0082,Dev More,Government,Delhi,INV00082,2025-08-24,2025-09-23,Insurance Premium,1,8551.49,9586.23,0.0,9586.23,Unpaid,Overdue
+C0083,Meera Deshmukh,Government,Nashik,INV00083,2025-09-29,2025-10-29,Customer Support Plan,2,1235.44,2594.42,2594.42,0.0,Paid,Paid
+C0084,Rohan Deshmukh,Business,Mumbai,INV00084,2025-07-28,2025-08-27,Healthcare Plan,4,1287.24,5771.98,0.0,5771.98,Unpaid,Overdue
+C0085,Sana Singh,Government,Delhi,INV00085,2026-02-11,2026-03-13,Insurance Premium,3,8770.28,26797.59,26797.59,0.0,Paid,Paid
+C0086,Diya Nair,Business,Bengaluru,INV00086,2025-09-24,2025-10-24,Business Utility Plan,2,6398.36,13436.56,4717.9,8718.66,Partly Paid,Overdue
+C0087,Neha Singh,Government,Pune,INV00087,2025-09-28,2025-10-28,Healthcare Plan,1,7936.78,8889.19,6614.26,2274.93,Partly Paid,Overdue
+C0088,Meera Mehta,Business,Mumbai,INV00088,2025-02-04,2025-03-06,Electricity Service,5,3529.75,19784.25,19784.25,0.0,Paid,Paid
+C0089,Priya Nair,Business,Nagpur,INV00089,2025-02-12,2025-03-14,Healthcare Plan,1,2652.37,2822.12,1322.78,1499.34,Partly Paid,Overdue
+C0090,Priya Nair,Business,Mumbai,INV00090,2025-07-29,2025-08-28,Healthcare Plan,1,2083.89,2188.08,2188.08,0.0,Paid,Paid
+C0091,Priya Pawar,Government,Delhi,INV00091,2026-05-04,2026-06-03,Insurance Premium,1,10024.73,10210.19,0.0,10210.19,Unpaid,Overdue
+C0092,Pooja Gupta,Individual,Chennai,INV00092,2026-06-13,2026-07-13,Customer Support Plan,1,846.81,948.43,948.43,0.0,Paid,Paid
+C0093,Aditi More,Business,Pune,INV00093,2026-02-26,2026-03-28,Banking Service Fee,4,2299.78,9787.86,9787.86,0.0,Paid,Paid
+C0094,Arjun Gupta,Government,Delhi,INV00094,2025-08-27,2025-09-26,Business Utility Plan,2,13717.81,30727.89,30727.89,0.0,Paid,Paid
+C0095,Diya Khan,Government,Nagpur,INV00095,2025-01-27,2025-02-26,Water Service,1,372.0,416.64,0.0,416.64,Unpaid,Overdue
+C0096,Sameer Pawar,Business,Chennai,INV00096,2026-02-04,2026-03-06,Banking Service Fee,3,871.04,2743.78,2743.78,0.0,Paid,Paid
+C0097,Rohan Iyer,Business,Delhi,INV00097,2026-06-27,2026-07-27,Business Utility Plan,2,4275.21,8529.04,8529.04,0.0,Paid,Paid
+C0098,Dev Nair,Government,Nagpur,INV00098,2025-07-15,2025-08-14,Business Utility Plan,5,5724.01,30051.05,30051.05,0.0,Paid,Paid
+C0099,Vivaan Patil,Business,Delhi,INV00099,2026-09-05,2026-10-05,Banking Service Fee,3,543.57,1771.6,0.0,1771.6,Unpaid,Overdue
+C0100,Tara Gupta,Individual,Bengaluru,INV00100,2026-05-12,2026-06-11,Business Utility Plan,2,7142.15,15998.42,5814.59,10183.83,Partly Paid,Overdue
+C0101,Aarav Joshi,Individual,Nagpur,INV00101,2026-07-19,2026-08-18,Business Utility Plan,1,14344.09,16418.25,0.0,16418.25,Unpaid,Overdue
+C0102,Rohan Gupta,Government,Pune,INV00102,2025-09-26,2025-10-26,Municipal Tax,1,1941.51,2038.59,0.0,2038.59,Unpaid,Overdue
+C0103,Meera Patil,Business,Nashik,INV00103,2026-02-02,2026-03-04,Banking Service Fee,5,355.4,1990.24,1990.24,0.0,Paid,Paid
+C0104,Rohan Shah,Business,Nagpur,INV00104,2026-05-02,2026-06-01,Insurance Premium,1,6600.11,6930.12,6930.12,0.0,Paid,Paid
+C0105,Neha Iyer,Individual,Nashik,INV00105,2026-05-04,2026-06-03,Business Utility Plan,3,4971.8,14878.11,14878.11,0.0,Paid,Paid
+C0106,Arjun Kulkarni,Individual,Nashik,INV00106,2025-09-24,2025-10-24,Electricity Service,1,3396.41,3387.92,3387.92,0.0,Paid,Paid
+C0107,Vivaan Iyer,Business,Nagpur,INV00107,2025-11-18,2025-12-18,Electricity Service,5,1149.33,6436.25,6436.25,0.0,Paid,Paid
+C0108,Arjun Khan,Business,Delhi,INV00108,2026-01-15,2026-02-14,Banking Service Fee,5,2102.72,11775.23,0.0,11775.23,Unpaid,Overdue
+C0109,Isha Gupta,Individual,Hyderabad,INV00109,2026-10-14,2026-11-13,Business Utility Plan,1,10751.33,12041.49,12041.49,0.0,Paid,Paid
+C0110,Aarav Patil,Government,Pune,INV00110,2026-04-17,2026-05-17,Healthcare Plan,2,6448.25,14761.34,14761.34,0.0,Paid,Paid
+C0111,Pooja Singh,Business,Bengaluru,INV00111,2025-06-01,2025-07-01,Electricity Service,1,2666.58,2989.23,2989.23,0.0,Paid,Paid
+C0112,Arjun Singh,Individual,Hyderabad,INV00112,2025-01-19,2025-02-18,Insurance Premium,1,4704.32,4939.54,4939.54,0.0,Paid,Paid
+C0113,Aditi Shah,Business,Nashik,INV00113,2026-03-24,2026-04-23,Municipal Tax,4,5886.98,27786.55,27786.55,0.0,Paid,Paid
+C0114,Dev Reddy,Government,Nagpur,INV00114,2026-09-17,2026-10-17,Water Service,2,550.15,1155.32,0.0,1155.32,Unpaid,Overdue
+C0115,Tara Khan,Government,Nagpur,INV00115,2026-01-29,2026-02-28,Municipal Tax,1,2028.62,2393.77,800.8,1592.97,Partly Paid,Overdue
+C0116,Isha Pawar,Business,Hyderabad,INV00116,2026-07-04,2026-08-03,Municipal Tax,3,4747.08,16804.66,0.0,16804.66,Unpaid,Overdue
+C0117,Priya Khan,Business,Mumbai,INV00117,2025-06-22,2025-07-22,Water Service,1,612.18,623.5,0.0,623.5,Unpaid,Overdue
+C0118,Priya Mehta,Government,Bengaluru,INV00118,2025-03-21,2025-04-20,Customer Support Plan,1,1196.1,1299.45,363.9,935.55,Partly Paid,Overdue
+C0119,Karan Iyer,Individual,Pune,INV00119,2025-03-01,2025-03-31,Municipal Tax,1,5641.41,6656.86,0.0,6656.86,Unpaid,Overdue
+C0120,Pooja Deshmukh,Business,Nashik,INV00120,2026-02-26,2026-03-28,Municipal Tax,4,3257.05,13862.0,0.0,13862.0,Unpaid,Overdue
+C0121,Nikhil Chavan,Business,Hyderabad,INV00121,2026-10-20,2026-11-19,Electricity Service,2,1500.31,3150.65,3150.65,0.0,Paid,Paid
+C0122,Sameer Chavan,Individual,Hyderabad,INV00122,2026-07-03,2026-08-02,Municipal Tax,2,5217.53,10408.98,2310.65,8098.33,Partly Paid,Overdue
+C0123,Sana More,Business,Delhi,INV00123,2025-04-09,2025-05-09,Municipal Tax,1,6052.52,6778.82,3114.5,3664.32,Partly Paid,Overdue
+C0124,Kabir Khan,Business,Mumbai,INV00124,2026-03-31,2026-04-30,Business Utility Plan,1,4729.29,4965.75,4965.75,0.0,Paid,Paid
+C0125,Meera Joshi,Business,Nagpur,INV00125,2026-06-06,2026-07-06,Water Service,1,1031.5,1028.92,1028.92,0.0,Paid,Paid
+C0126,Rahul Kulkarni,Business,Mumbai,INV00126,2025-10-19,2025-11-18,Municipal Tax,4,2514.14,10559.39,10559.39,0.0,Paid,Paid
+C0127,Dev More,Business,Nashik,INV00127,2026-05-11,2026-06-10,Insurance Premium,1,10370.46,11614.92,0.0,11614.92,Unpaid,Overdue
+C0128,Kabir Singh,Government,Delhi,INV00128,2025-01-24,2025-02-23,Insurance Premium,5,7277.1,40751.76,21331.32,19420.44,Partly Paid,Overdue
+C0129,Meera Reddy,Individual,Nagpur,INV00129,2026-04-07,2026-05-07,Municipal Tax,4,3620.97,15410.85,5567.95,9842.9,Partly Paid,Overdue
+C0130,Vivaan Deshmukh,Individual,Bengaluru,INV00130,2025-01-04,2025-02-03,Municipal Tax,1,6442.6,7602.27,0.0,7602.27,Unpaid,Overdue
+C0131,Pooja Deshmukh,Individual,Hyderabad,INV00131,2026-09-14,2026-10-14,Customer Support Plan,1,898.59,1007.32,0.0,1007.32,Unpaid,Overdue
+C0132,Aditi Joshi,Business,Pune,INV00132,2025-09-11,2025-10-11,Customer Support Plan,5,1763.2,8979.1,8979.1,0.0,Paid,Paid
+C0133,Kabir Reddy,Individual,Nashik,INV00133,2025-11-02,2025-12-02,Municipal Tax,5,5309.41,28246.06,0.0,28246.06,Unpaid,Overdue
+C0134,Sameer Sharma,Government,Mumbai,INV00134,2025-09-08,2025-10-08,Business Utility Plan,3,12916.65,39466.82,39466.82,0.0,Paid,Paid
+C0135,Rahul Chavan,Individual,Nagpur,INV00135,2025-07-03,2025-08-02,Water Service,1,319.17,357.47,185.08,172.39,Partly Paid,Overdue
+C0136,Kabir Sharma,Government,Nashik,INV00136,2025-10-24,2025-11-23,Insurance Premium,1,4978.75,5581.18,0.0,5581.18,Unpaid,Overdue
+C0137,Kabir Reddy,Government,Hyderabad,INV00137,2025-11-22,2025-12-22,Business Utility Plan,4,9271.56,38940.55,23857.61,15082.94,Partly Paid,Overdue
+C0138,Karan Chavan,Business,Mumbai,INV00138,2026-09-08,2026-10-08,Insurance Premium,1,11756.29,12344.1,0.0,12344.1,Unpaid,Overdue
+C0139,Aditi Chavan,Government,Hyderabad,INV00139,2026-02-16,2026-03-18,Banking Service Fee,1,445.59,467.87,467.87,0.0,Paid,Paid
+C0140,Rohan Patil,Business,Nagpur,INV00140,2026-08-25,2026-09-24,Insurance Premium,2,9980.96,21686.63,15021.71,6664.92,Partly Paid,Overdue
+C0141,Kabir Deshmukh,Government,Bengaluru,INV00141,2026-06-30,2026-07-30,Water Service,3,686.03,2160.99,2160.99,0.0,Paid,Paid
+C0142,Rohan Patil,Government,Mumbai,INV00142,2026-03-08,2026-04-07,Banking Service Fee,4,1126.42,4730.96,4730.96,0.0,Paid,Paid
+C0143,Karan Joshi,Individual,Mumbai,INV00143,2026-04-10,2026-05-10,Business Utility Plan,3,14857.01,52593.82,52593.82,0.0,Paid,Paid
+C0144,Ananya Deshmukh,Business,Nagpur,INV00144,2025-04-03,2025-05-03,Water Service,3,1119.19,3419.68,3419.68,0.0,Paid,Paid
+C0145,Meera Deshmukh,Individual,Nashik,INV00145,2025-04-13,2025-05-13,Insurance Premium,1,8420.56,8959.47,8959.47,0.0,Paid,Paid
+C0146,Rohan Sharma,Government,Delhi,INV00146,2025-10-16,2025-11-15,Customer Support Plan,4,1250.07,5723.32,5723.32,0.0,Paid,Paid
+C0147,Dev Shah,Government,Chennai,INV00147,2025-10-03,2025-11-02,Customer Support Plan,1,1285.42,1440.96,1440.96,0.0,Paid,Paid
+C0148,Isha Joshi,Individual,Chennai,INV00148,2026-07-05,2026-08-04,Water Service,5,836.49,4684.34,4684.34,0.0,Paid,Paid
+C0149,Nikhil Deshmukh,Individual,Delhi,INV00149,2025-09-01,2025-10-01,Insurance Premium,2,6303.33,14132.07,14132.07,0.0,Paid,Paid
+C0150,Rohan Mehta,Business,Pune,INV00150,2026-02-04,2026-03-06,Healthcare Plan,1,8815.13,9576.76,6656.01,2920.75,Partly Paid,Overdue
+C0151,Karan Mehta,Business,Pune,INV00151,2025-05-08,2025-06-07,Insurance Premium,3,4698.54,14356.39,14356.39,0.0,Paid,Paid
+C0152,Neha Deshmukh,Individual,Pune,INV00152,2025-07-07,2025-08-06,Electricity Service,1,1361.62,1448.76,1448.76,0.0,Paid,Paid
+C0153,Arjun Gupta,Government,Chennai,INV00153,2025-03-19,2025-04-18,Healthcare Plan,2,6595.44,15565.24,15565.24,0.0,Paid,Paid
+C0154,Karan Mehta,Business,Pune,INV00154,2025-05-22,2025-06-21,Customer Support Plan,4,483.83,1971.12,1971.12,0.0,Paid,Paid
+C0155,Ananya Khan,Individual,Pune,INV00155,2026-05-25,2026-06-24,Banking Service Fee,1,1839.45,1931.42,0.0,1931.42,Unpaid,Overdue
+C0156,Dev Iyer,Business,Delhi,INV00156,2025-10-01,2025-10-31,Electricity Service,5,762.27,3801.82,3801.82,0.0,Paid,Paid
+C0157,Karan Khan,Business,Nashik,INV00157,2026-03-12,2026-04-11,Healthcare Plan,1,4670.98,4969.92,0.0,4969.92,Unpaid,Overdue
+C0158,Rahul Chavan,Business,Mumbai,INV00158,2025-05-30,2025-06-29,Customer Support Plan,4,1218.43,5117.41,0.0,5117.41,Unpaid,Overdue
+C0159,Sana Gupta,Individual,Chennai,INV00159,2025-05-18,2025-06-17,Electricity Service,4,2998.9,13435.07,0.0,13435.07,Unpaid,Overdue
+C0160,Rohan Joshi,Individual,Chennai,INV00160,2025-06-25,2025-07-25,Healthcare Plan,4,3709.63,14801.42,0.0,14801.42,Unpaid,Overdue
+C0161,Tara Shah,Individual,Nashik,INV00161,2025-01-18,2025-02-17,Water Service,1,1294.6,1527.63,1170.21,357.42,Partly Paid,Overdue
+C0162,Karan Chavan,Government,Hyderabad,INV00162,2025-01-22,2025-02-21,Banking Service Fee,1,1557.45,1837.79,0.0,1837.79,Unpaid,Overdue
+C0163,Ananya Mehta,Individual,Chennai,INV00163,2026-02-28,2026-03-30,Banking Service Fee,2,2333.83,5507.84,5507.84,0.0,Paid,Paid
+C0164,Priya Chavan,Business,Delhi,INV00164,2026-01-18,2026-02-17,Healthcare Plan,3,4366.25,14670.6,3770.53,10900.07,Partly Paid,Overdue
+C0165,Rahul More,Government,Delhi,INV00165,2026-09-03,2026-10-03,Customer Support Plan,1,581.48,651.84,0.0,651.84,Unpaid,Overdue
+C0166,Vivaan Kulkarni,Business,Bengaluru,INV00166,2025-03-09,2025-04-08,Customer Support Plan,2,1311.14,3094.29,0.0,3094.29,Unpaid,Overdue
+C0167,Vivaan Reddy,Business,Mumbai,INV00167,2026-08-30,2026-09-29,Water Service,1,1906.49,1941.77,1941.77,0.0,Paid,Paid
+C0168,Vivaan Singh,Business,Bengaluru,INV00168,2025-12-18,2026-01-17,Business Utility Plan,1,13553.49,15993.12,10321.3,5671.82,Partly Paid,Overdue
+C0169,Karan Gupta,Business,Bengaluru,INV00169,2025-10-24,2025-11-23,Healthcare Plan,3,4672.71,16541.39,0.0,16541.39,Unpaid,Overdue
+C0170,Pooja Pawar,Individual,Nagpur,INV00170,2026-07-29,2026-08-28,Business Utility Plan,4,3863.76,18236.95,9700.89,8536.06,Partly Paid,Overdue
+C0171,Arjun Mehta,Business,Nagpur,INV00171,2026-08-14,2026-09-13,Insurance Premium,1,11106.28,12450.14,12450.14,0.0,Paid,Paid
+C0172,Karan Sharma,Individual,Hyderabad,INV00172,2025-09-24,2025-10-24,Electricity Service,2,2737.96,5462.23,0.0,5462.23,Unpaid,Overdue
+C0173,Rohan Chavan,Government,Pune,INV00173,2026-03-22,2026-04-21,Healthcare Plan,1,4321.72,5099.63,5099.63,0.0,Paid,Paid
+C0174,Pooja Mehta,Individual,Nashik,INV00174,2025-03-29,2025-04-28,Customer Support Plan,4,1571.9,7196.78,0.0,7196.78,Unpaid,Overdue
+C0175,Priya Pawar,Individual,Mumbai,INV00175,2025-06-22,2025-07-22,Electricity Service,1,1595.22,1882.36,1882.36,0.0,Paid,Paid
+C0176,Diya Pawar,Individual,Delhi,INV00176,2026-08-28,2026-09-27,Healthcare Plan,4,3632.51,17145.45,0.0,17145.45,Unpaid,Overdue
+C0177,Pooja More,Government,Nashik,INV00177,2025-06-03,2025-07-03,Municipal Tax,3,5872.15,20787.41,20787.41,0.0,Paid,Paid
+C0178,Aditi Pawar,Business,Pune,INV00178,2025-12-07,2026-01-06,Insurance Premium,2,6601.84,14344.48,14344.48,0.0,Paid,Paid
+C0179,Nikhil Khan,Business,Mumbai,INV00179,2025-07-07,2025-08-06,Healthcare Plan,1,3582.67,3761.8,3761.8,0.0,Paid,Paid
+C0180,Diya Reddy,Government,Mumbai,INV00180,2026-04-12,2026-05-12,Banking Service Fee,3,884.49,2646.84,2646.84,0.0,Paid,Paid
+C0181,Pooja Shah,Individual,Hyderabad,INV00181,2026-10-11,2026-11-10,Business Utility Plan,2,13466.43,28279.5,7684.96,20594.54,Partly Paid,Unpaid
+C0182,Sana Iyer,Government,Delhi,INV00182,2026-08-10,2026-09-09,Business Utility Plan,5,5163.52,30464.77,30464.77,0.0,Paid,Paid
+C0183,Rohan Reddy,Government,Nashik,INV00183,2026-03-28,2026-04-27,Insurance Premium,1,4526.25,4752.56,1868.4,2884.16,Partly Paid,Overdue
+C0184,Kabir Chavan,Government,Delhi,INV00184,2025-08-20,2025-09-19,Healthcare Plan,4,4717.59,19813.88,19813.88,0.0,Paid,Paid
+C0185,Kabir Joshi,Business,Mumbai,INV00185,2026-02-04,2026-03-06,Water Service,2,1949.48,4366.84,1397.71,2969.13,Partly Paid,Overdue
+C0186,Pooja Chavan,Government,Mumbai,INV00186,2025-01-08,2025-02-07,Insurance Premium,3,7683.0,27197.82,27197.82,0.0,Paid,Paid
+C0187,Rahul Shah,Government,Chennai,INV00187,2025-11-20,2025-12-20,Electricity Service,1,967.69,1083.81,1083.81,0.0,Paid,Paid
+C0188,Sameer Khan,Individual,Bengaluru,INV00188,2026-05-31,2026-06-30,Electricity Service,5,2930.2,17288.18,0.0,17288.18,Unpaid,Overdue
+C0189,Dev Reddy,Individual,Delhi,INV00189,2025-10-20,2025-11-19,Insurance Premium,5,1891.07,10272.29,0.0,10272.29,Unpaid,Overdue
+C0190,Kabir Gupta,Business,Hyderabad,INV00190,2025-05-04,2025-06-03,Municipal Tax,1,5991.83,7070.36,7070.36,0.0,Paid,Paid
+C0191,Karan Singh,Individual,Nagpur,INV00191,2025-07-10,2025-08-09,Water Service,1,714.89,818.26,0.0,818.26,Unpaid,Overdue
+C0192,Tara Kulkarni,Business,Delhi,INV00192,2026-07-31,2026-08-30,Municipal Tax,1,5187.09,5937.15,5937.15,0.0,Paid,Paid
+C0193,Kabir Patil,Government,Mumbai,INV00193,2026-08-08,2026-09-07,Banking Service Fee,1,2388.38,2733.74,2733.74,0.0,Paid,Paid
+C0194,Sana Reddy,Business,Nashik,INV00194,2025-03-29,2025-04-28,Municipal Tax,2,2331.07,5221.6,0.0,5221.6,Unpaid,Overdue
+C0195,Isha Gupta,Government,Nagpur,INV00195,2026-09-15,2026-10-15,Healthcare Plan,3,4707.41,16664.23,16664.23,0.0,Paid,Paid
+C0196,Kabir Gupta,Business,Mumbai,INV00196,2025-01-28,2025-02-27,Business Utility Plan,1,14967.24,17131.5,17131.5,0.0,Paid,Paid
+C0197,Nikhil Nair,Individual,Nashik,INV00197,2025-09-25,2025-10-25,Water Service,1,689.18,701.93,528.89,173.04,Partly Paid,Overdue
+C0198,Dev Joshi,Business,Nashik,INV00198,2025-04-14,2025-05-14,Customer Support Plan,1,556.0,604.04,0.0,604.04,Unpaid,Overdue
+C0199,Sana Gupta,Individual,Bengaluru,INV00199,2025-03-20,2025-04-19,Water Service,1,1106.22,1103.46,1103.46,0.0,Paid,Paid
+C0200,Dev Singh,Business,Delhi,INV00200,2025-08-31,2025-09-30,Municipal Tax,5,6159.4,36340.46,13179.49,23160.97,Partly Paid,Overdue
+C0201,Dev Joshi,Government,Delhi,INV00201,2026-06-16,2026-07-16,Customer Support Plan,2,1458.44,3062.72,1577.13,1485.59,Partly Paid,Overdue
+C0202,Kabir Deshmukh,Business,Hyderabad,INV00202,2025-07-12,2025-08-11,Customer Support Plan,4,1071.46,4275.13,4275.13,0.0,Paid,Paid
+C0203,Tara Mehta,Individual,Delhi,INV00203,2025-03-25,2025-04-24,Customer Support Plan,4,444.59,2098.46,2098.46,0.0,Paid,Paid
+C0204,Diya Iyer,Government,Nagpur,INV00204,2025-03-19,2025-04-18,Banking Service Fee,4,2486.86,11737.98,0.0,11737.98,Unpaid,Overdue
+C0205,Karan Chavan,Government,Pune,INV00205,2026-07-20,2026-08-19,Business Utility Plan,1,8546.92,8974.27,8974.27,0.0,Paid,Paid
+C0206,Nikhil Shah,Individual,Mumbai,INV00206,2026-05-23,2026-06-22,Banking Service Fee,2,1065.91,2238.41,2238.41,0.0,Paid,Paid
+C0207,Aditi Joshi,Business,Mumbai,INV00207,2026-01-10,2026-02-09,Water Service,1,932.97,1013.58,1013.58,0.0,Paid,Paid
+C0208,Sana Joshi,Individual,Nagpur,INV00208,2025-08-21,2025-09-20,Insurance Premium,1,11204.11,11764.32,11764.32,0.0,Paid,Paid
+C0209,Vivaan Iyer,Individual,Bengaluru,INV00209,2026-02-19,2026-03-21,Customer Support Plan,5,1691.21,9479.23,5961.75,3517.48,Partly Paid,Overdue
+C0210,Aarav Iyer,Individual,Chennai,INV00210,2025-03-23,2025-04-22,Electricity Service,2,4841.03,9657.86,9657.86,0.0,Paid,Paid
+C0211,Kabir Nair,Government,Nagpur,INV00211,2025-01-15,2025-02-14,Water Service,2,737.2,1548.12,0.0,1548.12,Unpaid,Overdue
+C0212,Neha Shah,Business,Hyderabad,INV00212,2025-06-03,2025-07-03,Customer Support Plan,1,784.92,852.73,0.0,852.73,Unpaid,Overdue
+C0213,Rohan Gupta,Government,Nagpur,INV00213,2026-10-03,2026-11-02,Customer Support Plan,1,1188.94,1248.39,1248.39,0.0,Paid,Paid
+C0214,Ananya Joshi,Individual,Nagpur,INV00214,2025-11-24,2025-12-24,Municipal Tax,5,3802.92,21296.35,21296.35,0.0,Paid,Paid
+C0215,Sameer Sharma,Individual,Bengaluru,INV00215,2026-06-22,2026-07-22,Banking Service Fee,4,2422.01,11431.89,0.0,11431.89,Unpaid,Overdue
+C0216,Pooja Singh,Government,Hyderabad,INV00216,2025-10-17,2025-11-16,Customer Support Plan,1,1108.32,1163.74,1163.74,0.0,Paid,Paid
+C0217,Tara Deshmukh,Government,Chennai,INV00217,2025-08-07,2025-09-06,Water Service,1,1689.58,1894.02,444.16,1449.86,Partly Paid,Overdue
+C0218,Diya More,Government,Nashik,INV00218,2025-11-23,2025-12-23,Electricity Service,2,4084.42,8577.28,8577.28,0.0,Paid,Paid
+C0219,Rahul Iyer,Individual,Bengaluru,INV00219,2025-01-27,2025-02-26,Municipal Tax,4,3601.95,16136.74,4710.33,11426.41,Partly Paid,Overdue
+C0220,Vivaan Shah,Individual,Chennai,INV00220,2025-10-06,2025-11-05,Water Service,1,304.51,319.74,319.74,0.0,Paid,Paid
+C0221,Sana Reddy,Individual,Nashik,INV00221,2025-05-20,2025-06-19,Water Service,5,1414.76,7204.67,7204.67,0.0,Paid,Paid
+C0222,Sana Joshi,Business,Chennai,INV00222,2025-03-24,2025-04-23,Insurance Premium,1,10032.75,10674.84,10674.84,0.0,Paid,Paid
+C0223,Pooja Patil,Business,Chennai,INV00223,2025-09-13,2025-10-13,Business Utility Plan,1,11516.01,12091.81,12091.81,0.0,Paid,Paid
+C0224,Aarav More,Government,Pune,INV00224,2026-02-02,2026-03-04,Banking Service Fee,5,2125.48,12540.33,12540.33,0.0,Paid,Paid
+C0225,Karan Mehta,Business,Nashik,INV00225,2025-04-22,2025-05-22,Customer Support Plan,1,1130.27,1265.9,1265.9,0.0,Paid,Paid
+C0226,Vivaan Sharma,Government,Delhi,INV00226,2026-02-13,2026-03-15,Healthcare Plan,1,7753.52,8874.67,3321.15,5553.52,Partly Paid,Overdue
+C0227,Karan Sharma,Business,Chennai,INV00227,2025-04-29,2025-05-29,Municipal Tax,3,4085.03,13725.7,13725.7,0.0,Paid,Paid
+C0228,Arjun Kulkarni,Individual,Mumbai,INV00228,2026-05-25,2026-06-24,Healthcare Plan,1,4365.9,4889.81,0.0,4889.81,Unpaid,Overdue
+C0229,Priya More,Individual,Delhi,INV00229,2026-01-26,2026-02-25,Insurance Premium,2,2153.65,5082.61,0.0,5082.61,Unpaid,Overdue
+C0230,Dev Joshi,Individual,Mumbai,INV00230,2026-05-01,2026-05-31,Customer Support Plan,3,1142.74,4045.3,1801.46,2243.84,Partly Paid,Overdue
+C0231,Rahul Iyer,Government,Pune,INV00231,2025-05-24,2025-06-23,Electricity Service,1,3564.34,3992.06,3992.06,0.0,Paid,Paid
+C0232,Aarav Shah,Government,Pune,INV00232,2025-02-10,2025-03-12,Water Service,4,1205.59,5239.01,0.0,5239.01,Unpaid,Overdue
+C0233,Isha Singh,Individual,Nashik,INV00233,2025-04-02,2025-05-02,Municipal Tax,1,2192.55,2302.18,2302.18,0.0,Paid,Paid
+C0234,Nikhil Shah,Individual,Nagpur,INV00234,2026-10-20,2026-11-19,Insurance Premium,4,7022.8,31462.14,13031.57,18430.57,Partly Paid,Unpaid
+C0235,Priya Chavan,Government,Nashik,INV00235,2026-08-06,2026-09-05,Electricity Service,5,1252.3,7019.14,7019.14,0.0,Paid,Paid
+C0236,Aditi Iyer,Business,Bengaluru,INV00236,2025-12-08,2026-01-07,Customer Support Plan,1,777.61,816.49,816.49,0.0,Paid,Paid
+C0237,Aarav Iyer,Business,Nashik,INV00237,2026-02-22,2026-03-24,Banking Service Fee,5,1638.71,9378.33,0.0,9378.33,Unpaid,Overdue
+C0238,Rohan More,Business,Pune,INV00238,2026-06-29,2026-07-29,Electricity Service,1,561.52,629.46,228.23,401.23,Partly Paid,Overdue
+C0239,Priya Kulkarni,Business,Mumbai,INV00239,2025-03-18,2025-04-17,Business Utility Plan,3,8243.79,26314.18,0.0,26314.18,Unpaid,Overdue
+C0240,Sameer Chavan,Business,Nashik,INV00240,2026-06-09,2026-07-09,Customer Support Plan,5,1778.22,10176.76,10176.76,0.0,Paid,Paid
+C0241,Priya More,Business,Mumbai,INV00241,2026-10-07,2026-11-06,Insurance Premium,1,9524.18,10000.39,0.0,10000.39,Unpaid,Unpaid
+C0242,Isha Shah,Government,Nashik,INV00242,2025-10-01,2025-10-31,Electricity Service,3,2536.11,8977.83,8977.83,0.0,Paid,Paid
+C0243,Vivaan Patil,Individual,Delhi,INV00243,2025-07-22,2025-08-21,Healthcare Plan,4,1882.44,8618.57,0.0,8618.57,Unpaid,Overdue
+C0244,Aarav Reddy,Business,Bengaluru,INV00244,2025-07-20,2025-08-19,Water Service,5,522.57,2926.39,2926.39,0.0,Paid,Paid
+C0245,Priya Mehta,Individual,Hyderabad,INV00245,2025-12-10,2026-01-09,Banking Service Fee,5,2213.4,11620.35,11620.35,0.0,Paid,Paid
+C0246,Nikhil Sharma,Individual,Delhi,INV00246,2025-01-28,2025-02-27,Customer Support Plan,1,695.25,755.32,755.32,0.0,Paid,Paid
+C0247,Priya Kulkarni,Individual,Nagpur,INV00247,2026-07-09,2026-08-08,Banking Service Fee,1,1145.21,1310.8,1310.8,0.0,Paid,Paid
+C0248,Neha Reddy,Business,Nashik,INV00248,2025-11-21,2025-12-21,Customer Support Plan,5,800.34,4481.9,4481.9,0.0,Paid,Paid
+C0249,Rohan Joshi,Individual,Chennai,INV00249,2026-07-19,2026-08-18,Insurance Premium,1,8099.64,8504.62,8504.62,0.0,Paid,Paid
+C0250,Priya Shah,Individual,Pune,INV00250,2026-02-16,2026-03-18,Business Utility Plan,3,7947.61,27290.51,15604.91,11685.6,Partly Paid,Overdue
+C0251,Neha More,Individual,Mumbai,INV00251,2025-12-05,2026-01-04,Electricity Service,1,2055.19,2301.81,2301.81,0.0,Paid,Paid
+C0252,Priya Shah,Business,Mumbai,INV00252,2025-02-12,2025-03-14,Electricity Service,1,2931.98,3078.58,3078.58,0.0,Paid,Paid
+C0253,Diya Pawar,Business,Chennai,INV00253,2026-05-06,2026-06-05,Banking Service Fee,1,1207.9,1268.3,0.0,1268.3,Unpaid,Overdue
+C0254,Vivaan Patil,Business,Hyderabad,INV00254,2026-04-19,2026-05-19,Municipal Tax,1,1712.15,1917.61,1917.61,0.0,Paid,Paid
+C0255,Dev Patil,Government,Pune,INV00255,2026-05-26,2026-06-25,Customer Support Plan,5,619.74,3470.54,2426.08,1044.46,Partly Paid,Overdue
+C0256,Sana Joshi,Individual,Pune,INV00256,2025-07-14,2025-08-13,Water Service,2,1892.54,4239.29,4239.29,0.0,Paid,Paid
+C0257,Aarav Reddy,Business,Bengaluru,INV00257,2026-09-05,2026-10-05,Water Service,2,1503.18,3547.5,1850.48,1697.02,Partly Paid,Overdue
+C0258,Karan Khan,Business,Nagpur,INV00258,2025-10-12,2025-11-11,Healthcare Plan,1,5738.43,6771.35,6771.35,0.0,Paid,Paid
+C0259,Karan Singh,Business,Chennai,INV00259,2026-05-07,2026-06-06,Insurance Premium,5,4356.64,24397.18,24397.18,0.0,Paid,Paid
+C0260,Tara Khan,Individual,Chennai,INV00260,2025-01-13,2025-02-12,Electricity Service,1,1813.75,2140.22,2140.22,0.0,Paid,Paid
+C0261,Sana Nair,Business,Hyderabad,INV00261,2025-07-29,2025-08-28,Customer Support Plan,5,1603.66,8980.5,8980.5,0.0,Paid,Paid
+C0262,Dev Kulkarni,Government,Nagpur,INV00262,2025-04-13,2025-05-13,Business Utility Plan,5,10710.62,56980.49,0.0,56980.49,Unpaid,Overdue
+C0263,Pooja Kulkarni,Business,Delhi,INV00263,2025-06-20,2025-07-20,Electricity Service,1,1000.24,1180.28,1180.28,0.0,Paid,Paid
+C0264,Dev Nair,Individual,Mumbai,INV00264,2025-07-06,2025-08-05,Healthcare Plan,1,6555.77,7735.81,7735.81,0.0,Paid,Paid
+C0265,Tara Iyer,Business,Nashik,INV00265,2025-03-24,2025-04-23,Insurance Premium,1,5873.94,6584.68,6584.68,0.0,Paid,Paid
+C0266,Neha Iyer,Business,Mumbai,INV00266,2026-06-01,2026-07-01,Healthcare Plan,2,3492.24,7333.7,0.0,7333.7,Unpaid,Overdue
+C0267,Dev Singh,Individual,Chennai,INV00267,2026-04-01,2026-05-01,Healthcare Plan,1,6765.76,6890.93,6890.93,0.0,Paid,Paid
+C0268,Sana Iyer,Individual,Pune,INV00268,2025-03-22,2025-04-21,Municipal Tax,1,4655.84,5493.89,5493.89,0.0,Paid,Paid
+C0269,Tara More,Business,Nagpur,INV00269,2025-06-11,2025-07-11,Banking Service Fee,3,751.99,2526.69,2526.69,0.0,Paid,Paid
+C0270,Aditi Pawar,Individual,Delhi,INV00270,2025-02-01,2025-03-03,Healthcare Plan,4,3187.63,13852.16,0.0,13852.16,Unpaid,Overdue
+C0271,Isha Mehta,Individual,Hyderabad,INV00271,2025-08-14,2025-09-13,Customer Support Plan,2,868.65,1887.4,1094.2,793.2,Partly Paid,Overdue
+C0272,Aarav Deshmukh,Individual,Chennai,INV00272,2026-05-02,2026-06-01,Water Service,1,1453.64,1629.53,1629.53,0.0,Paid,Paid
+C0273,Nikhil Khan,Government,Delhi,INV00273,2025-12-06,2026-01-05,Healthcare Plan,5,4460.15,22245.0,22245.0,0.0,Paid,Paid
+C0274,Isha Nair,Government,Pune,INV00274,2025-06-06,2025-07-06,Customer Support Plan,1,1117.69,1318.87,1318.87,0.0,Paid,Paid
+C0275,Pooja Khan,Business,Nashik,INV00275,2025-03-10,2025-04-09,Banking Service Fee,1,472.58,496.21,496.21,0.0,Paid,Paid
+C0276,Tara Sharma,Government,Mumbai,INV00276,2025-11-20,2025-12-20,Insurance Premium,1,3591.7,3771.29,3771.29,0.0,Paid,Paid
+C0277,Tara Patil,Individual,Bengaluru,INV00277,2025-12-06,2026-01-05,Business Utility Plan,3,8781.94,31088.07,31088.07,0.0,Paid,Paid
+C0278,Rahul Chavan,Government,Nashik,INV00278,2026-07-25,2026-08-24,Insurance Premium,4,10325.77,42067.19,42067.19,0.0,Paid,Paid
+C0279,Aditi Joshi,Individual,Bengaluru,INV00279,2025-11-04,2025-12-04,Customer Support Plan,4,1772.54,7948.07,2241.97,5706.1,Partly Paid,Overdue
+C0280,Aditi Patil,Individual,Delhi,INV00280,2025-10-05,2025-11-04,Municipal Tax,3,5516.95,18536.95,18536.95,0.0,Paid,Paid
+C0281,Karan Nair,Government,Bengaluru,INV00281,2026-07-08,2026-08-07,Customer Support Plan,4,1329.68,6276.09,6276.09,0.0,Paid,Paid
+C0282,Sana Iyer,Individual,Pune,INV00282,2025-04-24,2025-05-24,Banking Service Fee,3,1256.51,4448.05,4448.05,0.0,Paid,Paid
+C0283,Arjun Singh,Business,Hyderabad,INV00283,2026-03-28,2026-04-27,Water Service,5,890.16,4984.9,0.0,4984.9,Unpaid,Overdue
+C0284,Ananya Chavan,Business,Hyderabad,INV00284,2025-09-01,2025-10-01,Banking Service Fee,1,1753.89,1966.12,899.96,1066.16,Partly Paid,Overdue
+C0285,Karan Joshi,Individual,Nashik,INV00285,2025-11-26,2025-12-26,Electricity Service,1,2460.49,2506.01,0.0,2506.01,Unpaid,Overdue
+C0286,Priya Nair,Individual,Hyderabad,INV00286,2025-07-29,2025-08-28,Customer Support Plan,1,895.85,940.64,940.64,0.0,Paid,Paid
+C0287,Rohan Chavan,Government,Bengaluru,INV00287,2025-09-15,2025-10-15,Insurance Premium,5,1634.34,9642.61,6299.19,3343.42,Partly Paid,Overdue
+C0288,Aarav More,Individual,Mumbai,INV00288,2025-10-17,2025-11-16,Electricity Service,4,4564.92,19172.66,19172.66,0.0,Paid,Paid
+C0289,Isha Sharma,Business,Nashik,INV00289,2025-02-21,2025-03-23,Customer Support Plan,3,1462.16,5176.05,1380.47,3795.58,Partly Paid,Overdue
+C0290,Isha Iyer,Individual,Mumbai,INV00290,2026-01-17,2026-02-16,Business Utility Plan,4,4477.57,18805.79,0.0,18805.79,Unpaid,Overdue
+C0291,Diya Patil,Individual,Nagpur,INV00291,2025-04-04,2025-05-04,Water Service,1,1544.34,1822.32,0.0,1822.32,Unpaid,Overdue
+C0292,Neha Pawar,Business,Pune,INV00292,2026-01-23,2026-02-22,Healthcare Plan,1,1598.42,1594.42,0.0,1594.42,Unpaid,Overdue
+C0293,Rahul Khan,Business,Delhi,INV00293,2025-12-14,2026-01-13,Insurance Premium,2,4975.5,10135.09,10135.09,0.0,Paid,Paid
+C0294,Neha Patil,Business,Nagpur,INV00294,2025-09-11,2025-10-11,Business Utility Plan,1,11810.28,12566.14,12566.14,0.0,Paid,Paid
+C0295,Nikhil Gupta,Business,Mumbai,INV00295,2026-10-18,2026-11-17,Banking Service Fee,3,1049.13,3205.62,3205.62,0.0,Paid,Paid
+C0296,Tara Patil,Government,Nashik,INV00296,2025-03-31,2025-04-30,Banking Service Fee,1,495.96,585.23,585.23,0.0,Paid,Paid
+C0297,Nikhil Gupta,Government,Pune,INV00297,2026-06-29,2026-07-29,Water Service,1,1326.65,1485.85,1485.85,0.0,Paid,Paid
+C0298,Ananya Shah,Government,Bengaluru,INV00298,2026-06-02,2026-07-02,Municipal Tax,3,6440.01,20556.51,20556.51,0.0,Paid,Paid
+C0299,Rohan Joshi,Business,Chennai,INV00299,2026-03-06,2026-04-05,Customer Support Plan,1,414.37,488.96,0.0,488.96,Unpaid,Overdue
+C0300,Sameer Gupta,Government,Delhi,INV00300,2026-07-19,2026-08-18,Insurance Premium,1,6709.92,7515.11,0.0,7515.11,Unpaid,Overdue
+C0301,Sana Shah,Government,Delhi,INV00301,2025-06-21,2025-07-21,Insurance Premium,5,11243.3,66335.47,66335.47,0.0,Paid,Paid
+C0302,Arjun Shah,Business,Nagpur,INV00302,2026-03-26,2026-04-25,Business Utility Plan,4,10003.2,47215.1,47215.1,0.0,Paid,Paid
+C0303,Vivaan Reddy,Government,Bengaluru,INV00303,2026-04-06,2026-05-06,Municipal Tax,2,5486.27,11674.78,11674.78,0.0,Paid,Paid
+C0304,Karan Mehta,Government,Mumbai,INV00304,2026-03-19,2026-04-18,Municipal Tax,3,3151.16,11155.11,11155.11,0.0,Paid,Paid
+C0305,Nikhil Shah,Government,Nagpur,INV00305,2026-04-08,2026-05-08,Electricity Service,2,1434.2,3384.71,3384.71,0.0,Paid,Paid
+C0306,Arjun Patil,Individual,Nashik,INV00306,2026-08-14,2026-09-13,Water Service,1,1775.79,2095.43,2095.43,0.0,Paid,Paid
+C0307,Nikhil Shah,Government,Pune,INV00307,2026-04-05,2026-05-05,Banking Service Fee,1,327.4,326.58,0.0,326.58,Unpaid,Overdue
+C0308,Ananya Shah,Business,Hyderabad,INV00308,2025-04-30,2025-05-30,Insurance Premium,1,2041.23,2143.29,667.29,1476.0,Partly Paid,Overdue
+C0309,Diya Nair,Business,Mumbai,INV00309,2025-02-22,2025-03-24,Municipal Tax,2,4151.37,8834.11,8834.11,0.0,Paid,Paid
+C0310,Sana Chavan,Individual,Bengaluru,INV00310,2026-05-26,2026-06-25,Banking Service Fee,4,1384.26,6337.7,4862.88,1474.82,Partly Paid,Overdue
+C0311,Sana Kulkarni,Individual,Mumbai,INV00311,2026-07-29,2026-08-28,Insurance Premium,1,10561.88,11829.31,11829.31,0.0,Paid,Paid
+C0312,Kabir Mehta,Individual,Hyderabad,INV00312,2025-10-22,2025-11-21,Water Service,3,974.61,3450.12,3450.12,0.0,Paid,Paid
+C0313,Dev Patil,Business,Delhi,INV00313,2025-05-22,2025-06-21,Business Utility Plan,1,14789.23,16563.94,5508.27,11055.67,Partly Paid,Overdue
+C0314,Isha Mehta,Government,Chennai,INV00314,2025-07-30,2025-08-29,Water Service,4,1706.72,6809.82,6809.82,0.0,Paid,Paid
+C0315,Rohan Pawar,Government,Hyderabad,INV00315,2026-09-09,2026-10-09,Customer Support Plan,2,1788.53,4006.31,4006.31,0.0,Paid,Paid
+C0316,Tara Pawar,Business,Chennai,INV00316,2025-10-12,2025-11-11,Municipal Tax,2,2479.36,4946.32,0.0,4946.32,Unpaid,Overdue
+C0317,Dev Gupta,Individual,Delhi,INV00317,2025-10-24,2025-11-23,Municipal Tax,5,1240.09,6944.5,0.0,6944.5,Unpaid,Overdue
+C0318,Aditi Chavan,Individual,Delhi,INV00318,2026-09-02,2026-10-02,Banking Service Fee,2,2271.42,4769.98,4769.98,0.0,Paid,Paid
+C0319,Neha Kulkarni,Business,Hyderabad,INV00319,2025-07-19,2025-08-18,Insurance Premium,5,5339.66,27192.22,14790.76,12401.46,Partly Paid,Overdue
+C0320,Arjun Joshi,Individual,Bengaluru,INV00320,2025-10-23,2025-11-22,Banking Service Fee,4,2015.97,8213.06,8213.06,0.0,Paid,Paid
+C0321,Tara Deshmukh,Business,Bengaluru,INV00321,2026-10-06,2026-11-05,Water Service,5,1788.69,10016.66,0.0,10016.66,Unpaid,Unpaid
+C0322,Karan Kulkarni,Government,Delhi,INV00322,2026-03-18,2026-04-17,Healthcare Plan,2,5611.0,13241.96,13241.96,0.0,Paid,Paid
+C0323,Aarav Gupta,Individual,Hyderabad,INV00323,2025-12-12,2026-01-11,Customer Support Plan,1,898.46,1060.18,1060.18,0.0,Paid,Paid
+C0324,Neha Khan,Individual,Delhi,INV00324,2026-08-11,2026-09-10,Municipal Tax,4,5594.45,26405.8,26405.8,0.0,Paid,Paid
+C0325,Meera Gupta,Individual,Bengaluru,INV00325,2026-05-24,2026-06-23,Business Utility Plan,5,6831.39,38255.78,28201.41,10054.37,Partly Paid,Overdue
+C0326,Karan Gupta,Business,Delhi,INV00326,2025-04-28,2025-05-28,Insurance Premium,2,2835.43,6490.86,3335.0,3155.86,Partly Paid,Overdue
+C0327,Aarav Singh,Business,Nashik,INV00327,2025-05-30,2025-06-29,Banking Service Fee,2,1709.28,3828.79,0.0,3828.79,Unpaid,Overdue
+C0328,Aditi Singh,Government,Nashik,INV00328,2025-02-26,2025-03-28,Municipal Tax,3,5448.37,19287.23,19287.23,0.0,Paid,Paid
+C0329,Arjun Singh,Individual,Nashik,INV00329,2026-09-04,2026-10-04,Water Service,4,399.2,1626.34,841.89,784.45,Partly Paid,Overdue
+C0330,Rohan Kulkarni,Individual,Nashik,INV00330,2025-01-14,2025-02-13,Electricity Service,1,612.85,643.49,0.0,643.49,Unpaid,Overdue
+C0331,Kabir Reddy,Business,Delhi,INV00331,2025-04-24,2025-05-24,Business Utility Plan,3,13377.21,45934.66,45934.66,0.0,Paid,Paid
+C0332,Dev Kulkarni,Business,Nashik,INV00332,2026-03-31,2026-04-30,Customer Support Plan,1,649.02,726.9,328.49,398.41,Partly Paid,Overdue
+C0333,Neha Joshi,Business,Hyderabad,INV00333,2025-10-26,2025-11-25,Healthcare Plan,1,7424.55,7899.72,2066.5,5833.22,Partly Paid,Overdue
+C0334,Nikhil Reddy,Business,Delhi,INV00334,2026-05-29,2026-06-28,Healthcare Plan,1,1267.04,1450.26,1450.26,0.0,Paid,Paid
+C0335,Rahul More,Government,Chennai,INV00335,2025-10-03,2025-11-02,Customer Support Plan,2,1584.42,3552.27,3552.27,0.0,Paid,Paid
+C0336,Sana Patil,Government,Hyderabad,INV00336,2025-07-24,2025-08-23,Water Service,1,1779.64,2036.97,0.0,2036.97,Unpaid,Overdue
+C0337,Sameer Singh,Business,Nashik,INV00337,2025-04-14,2025-05-14,Insurance Premium,2,4840.08,11422.59,11422.59,0.0,Paid,Paid
+C0338,Aditi Deshmukh,Government,Delhi,INV00338,2026-03-15,2026-04-14,Customer Support Plan,2,1752.94,3808.78,3808.78,0.0,Paid,Paid
+C0339,Aarav Shah,Individual,Chennai,INV00339,2026-07-01,2026-07-31,Insurance Premium,2,7096.53,14455.63,0.0,14455.63,Unpaid,Overdue
+C0340,Aditi Khan,Business,Hyderabad,INV00340,2026-07-14,2026-08-13,Electricity Service,1,4585.49,5140.34,5140.34,0.0,Paid,Paid
+C0341,Aditi Pawar,Government,Bengaluru,INV00341,2025-09-02,2025-10-02,Insurance Premium,4,1633.96,7320.14,7320.14,0.0,Paid,Paid
+C0342,Rohan Joshi,Business,Mumbai,INV00342,2025-02-14,2025-03-16,Customer Support Plan,4,1242.08,5686.74,5686.74,0.0,Paid,Paid
+C0343,Rahul Reddy,Business,Pune,INV00343,2026-06-05,2026-07-05,Insurance Premium,4,11816.4,51349.35,51349.35,0.0,Paid,Paid
+C0344,Pooja Reddy,Business,Bengaluru,INV00344,2025-10-24,2025-11-23,Electricity Service,1,4500.77,4725.81,4725.81,0.0,Paid,Paid
+C0345,Aarav Patil,Business,Hyderabad,INV00345,2025-03-03,2025-04-02,Banking Service Fee,4,771.5,3240.3,3240.3,0.0,Paid,Paid
+C0346,Isha Nair,Individual,Nagpur,INV00346,2026-01-15,2026-02-14,Banking Service Fee,4,383.56,1718.35,1040.84,677.51,Partly Paid,Overdue
+C0347,Vivaan Gupta,Government,Delhi,INV00347,2026-05-27,2026-06-26,Water Service,1,1911.94,1907.16,0.0,1907.16,Unpaid,Overdue
+C0348,Nikhil Nair,Business,Pune,INV00348,2026-07-05,2026-08-04,Municipal Tax,1,3021.22,3386.79,3386.79,0.0,Paid,Paid
+C0349,Aarav Gupta,Business,Mumbai,INV00349,2025-02-16,2025-03-18,Municipal Tax,1,6624.37,7816.76,4741.01,3075.75,Partly Paid,Overdue
+C0350,Nikhil More,Business,Hyderabad,INV00350,2026-01-10,2026-02-09,Electricity Service,2,1972.26,4654.53,1571.68,3082.85,Partly Paid,Overdue
+C0351,Pooja Chavan,Individual,Mumbai,INV00351,2025-10-13,2025-11-12,Insurance Premium,1,6537.3,7321.78,5203.86,2117.92,Partly Paid,Overdue
+C0352,Isha Shah,Individual,Hyderabad,INV00352,2026-06-28,2026-07-28,Insurance Premium,1,11681.38,12690.65,12690.65,0.0,Paid,Paid
+C0353,Karan Patil,Individual,Delhi,INV00353,2025-04-11,2025-05-11,Insurance Premium,1,2687.49,2821.86,2821.86,0.0,Paid,Paid
+C0354,Pooja More,Business,Nagpur,INV00354,2025-06-01,2025-07-01,Customer Support Plan,3,668.22,2245.22,0.0,2245.22,Unpaid,Overdue
+C0355,Karan Shah,Business,Delhi,INV00355,2026-03-03,2026-04-02,Healthcare Plan,1,8994.34,10073.66,0.0,10073.66,Unpaid,Overdue
+C0356,Arjun Reddy,Business,Mumbai,INV00356,2025-01-24,2025-02-23,Electricity Service,4,3871.12,18271.69,18271.69,0.0,Paid,Paid
+C0357,Diya Reddy,Individual,Pune,INV00357,2025-09-27,2025-10-27,Water Service,1,1502.64,1632.47,782.8,849.67,Partly Paid,Overdue
+C0358,Ananya Nair,Individual,Pune,INV00358,2026-06-04,2026-07-04,Banking Service Fee,1,748.84,883.63,883.63,0.0,Paid,Paid
+C0359,Aarav Khan,Government,Hyderabad,INV00359,2025-11-24,2025-12-24,Banking Service Fee,2,986.57,2209.92,0.0,2209.92,Unpaid,Overdue
+C0360,Kabir Joshi,Government,Nashik,INV00360,2025-02-08,2025-03-10,Water Service,1,1247.57,1472.13,1472.13,0.0,Paid,Paid
+C0361,Aditi Khan,Business,Pune,INV00361,2026-10-17,2026-11-16,Electricity Service,1,4432.63,4654.26,0.0,4654.26,Unpaid,Unpaid
+C0362,Rahul Joshi,Government,Pune,INV00362,2025-02-05,2025-03-07,Water Service,5,1437.98,8484.08,6312.73,2171.35,Partly Paid,Overdue
+C0363,Sana Sharma,Business,Hyderabad,INV00363,2025-01-28,2025-02-27,Business Utility Plan,1,13890.27,16390.52,16390.52,0.0,Paid,Paid
+C0364,Kabir Joshi,Government,Hyderabad,INV00364,2026-02-10,2026-03-12,Insurance Premium,1,10446.04,11114.59,6457.91,4656.68,Partly Paid,Overdue
+C0365,Vivaan Singh,Individual,Mumbai,INV00365,2026-09-26,2026-10-26,Customer Support Plan,1,472.01,528.65,0.0,528.65,Unpaid,Overdue
+C0366,Aarav Mehta,Government,Mumbai,INV00366,2026-08-15,2026-09-14,Water Service,3,1363.59,4827.11,4827.11,0.0,Paid,Paid
+C0367,Aarav Shah,Government,Delhi,INV00367,2025-03-19,2025-04-18,Business Utility Plan,3,3030.78,9674.25,9674.25,0.0,Paid,Paid
+C0368,Diya Singh,Government,Bengaluru,INV00368,2025-11-30,2025-12-30,Business Utility Plan,1,5754.36,5860.82,5860.82,0.0,Paid,Paid
+C0369,Priya Nair,Government,Bengaluru,INV00369,2026-01-02,2026-02-01,Business Utility Plan,1,8222.31,9208.99,9208.99,0.0,Paid,Paid
+C0370,Sana Iyer,Government,Pune,INV00370,2026-05-11,2026-06-10,Customer Support Plan,3,1304.59,4109.46,4109.46,0.0,Paid,Paid
+C0371,Kabir Deshmukh,Government,Bengaluru,INV00371,2025-09-22,2025-10-22,Customer Support Plan,1,1138.29,1195.2,1195.2,0.0,Paid,Paid
+C0372,Isha Deshmukh,Business,Chennai,INV00372,2025-09-19,2025-10-19,Electricity Service,4,4181.96,18173.12,18173.12,0.0,Paid,Paid
+C0373,Sameer Nair,Government,Pune,INV00373,2025-11-20,2025-12-20,Customer Support Plan,1,651.25,663.3,663.3,0.0,Paid,Paid
+C0374,Sameer More,Business,Delhi,INV00374,2025-05-24,2025-06-23,Business Utility Plan,1,14621.96,15557.76,0.0,15557.76,Unpaid,Overdue
+C0375,Diya More,Government,Delhi,INV00375,2026-09-10,2026-10-10,Banking Service Fee,5,715.99,3809.06,3809.06,0.0,Paid,Paid
+C0376,Sana Iyer,Individual,Hyderabad,INV00376,2025-07-31,2025-08-30,Business Utility Plan,2,10923.42,22939.18,0.0,22939.18,Unpaid,Overdue
+C0377,Sana Reddy,Individual,Nashik,INV00377,2026-04-24,2026-05-24,Customer Support Plan,3,1579.91,4827.42,981.09,3846.33,Partly Paid,Overdue
+C0378,Aditi Mehta,Business,Bengaluru,INV00378,2025-08-14,2025-09-13,Banking Service Fee,1,2280.9,2394.95,2394.95,0.0,Paid,Paid
+C0379,Isha Gupta,Individual,Chennai,INV00379,2025-09-16,2025-10-16,Customer Support Plan,1,1769.19,1981.49,1981.49,0.0,Paid,Paid
+C0380,Aarav Nair,Individual,Nagpur,INV00380,2025-08-21,2025-09-20,Municipal Tax,1,5104.4,5431.08,0.0,5431.08,Unpaid,Overdue
+C0381,Arjun More,Individual,Chennai,INV00381,2026-05-31,2026-06-30,Municipal Tax,5,4666.19,26130.66,26130.66,0.0,Paid,Paid
+C0382,Tara Pawar,Business,Pune,INV00382,2026-01-25,2026-02-24,Banking Service Fee,2,1516.63,3184.92,3184.92,0.0,Paid,Paid
+C0383,Meera Nair,Business,Nagpur,INV00383,2025-01-27,2025-02-26,Banking Service Fee,1,329.13,376.73,136.13,240.6,Partly Paid,Overdue
+C0384,Ananya Joshi,Business,Chennai,INV00384,2026-01-24,2026-02-23,Customer Support Plan,1,1484.44,1751.64,1751.64,0.0,Paid,Paid
+C0385,Rohan Sharma,Individual,Delhi,INV00385,2025-05-02,2025-06-01,Municipal Tax,4,6469.27,26355.81,26355.81,0.0,Paid,Paid
+C0386,Rahul Chavan,Individual,Pune,INV00386,2026-08-13,2026-09-12,Municipal Tax,2,1724.89,3622.27,3622.27,0.0,Paid,Paid
+C0387,Aarav Sharma,Government,Pune,INV00387,2025-11-11,2025-12-11,Municipal Tax,4,1198.58,4782.33,4782.33,0.0,Paid,Paid
+C0388,Karan Reddy,Business,Mumbai,INV00388,2025-11-17,2025-12-17,Business Utility Plan,1,7155.29,8021.09,0.0,8021.09,Unpaid,Overdue
+C0389,Sameer Patil,Individual,Hyderabad,INV00389,2025-03-06,2025-04-05,Municipal Tax,1,1874.16,1967.87,1212.19,755.68,Partly Paid,Overdue
+C0390,Rahul Chavan,Business,Nagpur,INV00390,2025-03-02,2025-04-01,Business Utility Plan,3,14314.37,45090.27,0.0,45090.27,Unpaid,Overdue
+C0391,Dev Singh,Business,Bengaluru,INV00391,2025-03-26,2025-04-25,Municipal Tax,5,2980.72,16692.03,16692.03,0.0,Paid,Paid
+C0392,Kabir Kulkarni,Business,Bengaluru,INV00392,2026-03-02,2026-04-01,Electricity Service,5,1163.09,6513.3,6513.3,0.0,Paid,Paid
+C0393,Sameer Chavan,Business,Bengaluru,INV00393,2025-08-10,2025-09-09,Healthcare Plan,1,6094.28,6825.59,2209.17,4616.42,Partly Paid,Overdue
+C0394,Diya Deshmukh,Individual,Mumbai,INV00394,2026-08-13,2026-09-12,Banking Service Fee,2,1142.43,2327.13,0.0,2327.13,Unpaid,Overdue
+C0395,Ananya Kulkarni,Government,Nagpur,INV00395,2025-11-28,2025-12-28,Banking Service Fee,1,1128.03,1184.43,1184.43,0.0,Paid,Paid
+C0396,Vivaan Joshi,Government,Bengaluru,INV00396,2026-08-07,2026-09-06,Insurance Premium,1,9560.26,11281.11,8343.1,2938.01,Partly Paid,Overdue
+C0397,Rahul Khan,Business,Nashik,INV00397,2026-08-16,2026-09-15,Insurance Premium,4,1704.48,6800.87,6800.87,0.0,Paid,Paid
+C0398,Neha Joshi,Business,Hyderabad,INV00398,2026-08-31,2026-09-30,Water Service,5,1647.51,8389.94,8389.94,0.0,Paid,Paid
+C0399,Ananya Shah,Business,Pune,INV00399,2026-09-12,2026-10-12,Municipal Tax,1,2611.82,2925.24,0.0,2925.24,Unpaid,Overdue
+C0400,Rahul More,Business,Nagpur,INV00400,2025-01-22,2025-02-21,Banking Service Fee,2,2349.84,4934.66,0.0,4934.66,Unpaid,Overdue
+C0401,Sana More,Individual,Pune,INV00401,2025-08-08,2025-09-07,Insurance Premium,4,10368.17,48937.76,0.0,48937.76,Unpaid,Overdue
+C0402,Nikhil More,Business,Pune,INV00402,2025-04-03,2025-05-03,Water Service,4,1034.65,4639.37,0.0,4639.37,Unpaid,Overdue
+C0403,Pooja Chavan,Business,Delhi,INV00403,2025-12-31,2026-01-30,Water Service,2,1455.43,3434.81,1593.28,1841.53,Partly Paid,Overdue
+C0404,Aarav Pawar,Business,Bengaluru,INV00404,2025-12-30,2026-01-29,Customer Support Plan,1,1120.4,1322.07,0.0,1322.07,Unpaid,Overdue
+C0405,Sana Chavan,Business,Bengaluru,INV00405,2026-10-14,2026-11-13,Banking Service Fee,2,2497.78,5595.03,2556.1,3038.93,Partly Paid,Unpaid
+C0406,Ananya Gupta,Government,Nashik,INV00406,2025-02-13,2025-03-15,Electricity Service,1,1017.65,1068.53,0.0,1068.53,Unpaid,Overdue
+C0407,Karan Singh,Individual,Pune,INV00407,2025-01-04,2025-02-03,Banking Service Fee,4,1029.82,4613.59,4613.59,0.0,Paid,Paid
+C0408,Nikhil Patil,Government,Hyderabad,INV00408,2026-07-15,2026-08-14,Healthcare Plan,2,3421.37,7663.87,7663.87,0.0,Paid,Paid
+C0409,Vivaan Khan,Individual,Mumbai,INV00409,2025-09-14,2025-10-14,Electricity Service,2,991.86,2082.91,0.0,2082.91,Unpaid,Overdue
+C0410,Kabir Nair,Individual,Hyderabad,INV00410,2026-02-05,2026-03-07,Customer Support Plan,1,1062.91,1116.06,541.59,574.47,Partly Paid,Overdue
+C0411,Rohan Khan,Individual,Chennai,INV00411,2025-01-28,2025-02-27,Insurance Premium,1,2124.03,2378.91,2378.91,0.0,Paid,Paid
+C0412,Pooja Gupta,Individual,Nashik,INV00412,2025-02-05,2025-03-07,Electricity Service,5,1742.84,9467.1,2251.86,7215.24,Partly Paid,Overdue
+C0413,Tara Chavan,Individual,Hyderabad,INV00413,2025-06-29,2025-07-29,Banking Service Fee,1,1995.69,2095.47,1059.52,1035.95,Partly Paid,Overdue
+C0414,Priya Khan,Government,Pune,INV00414,2025-01-20,2025-02-19,Water Service,5,1501.35,8407.56,0.0,8407.56,Unpaid,Overdue
+C0415,Aditi Deshmukh,Business,Pune,INV00415,2025-12-12,2026-01-11,Water Service,1,1644.64,1940.68,1940.68,0.0,Paid,Paid
+C0416,Sameer Kulkarni,Government,Chennai,INV00416,2026-05-17,2026-06-16,Business Utility Plan,1,5112.87,5852.19,5852.19,0.0,Paid,Paid
+C0417,Arjun Singh,Government,Mumbai,INV00417,2025-12-11,2026-01-10,Municipal Tax,4,2812.19,13273.54,13273.54,0.0,Paid,Paid
+C0418,Priya More,Individual,Pune,INV00418,2025-12-24,2026-01-23,Municipal Tax,1,1749.61,1837.09,1837.09,0.0,Paid,Paid
+C0419,Diya More,Government,Bengaluru,INV00419,2025-05-04,2025-06-03,Business Utility Plan,5,14020.09,73605.47,57246.22,16359.25,Partly Paid,Overdue
+C0420,Meera Sharma,Business,Bengaluru,INV00420,2025-10-20,2025-11-19,Customer Support Plan,4,1296.89,5446.94,0.0,5446.94,Unpaid,Overdue
+C0421,Aditi Shah,Government,Bengaluru,INV00421,2025-04-13,2025-05-13,Insurance Premium,1,1638.71,1634.61,0.0,1634.61,Unpaid,Overdue
+C0422,Diya More,Business,Mumbai,INV00422,2026-08-07,2026-09-06,Electricity Service,3,948.17,2986.74,2986.74,0.0,Paid,Paid
+C0423,Arjun Chavan,Individual,Nashik,INV00423,2026-03-20,2026-04-19,Healthcare Plan,2,3674.9,8672.76,8672.76,0.0,Paid,Paid
+C0424,Pooja Nair,Individual,Bengaluru,INV00424,2025-01-20,2025-02-19,Municipal Tax,1,6113.32,6418.99,0.0,6418.99,Unpaid,Overdue
+C0425,Ananya Nair,Business,Mumbai,INV00425,2026-01-16,2026-02-15,Water Service,4,735.09,3365.54,2242.75,1122.79,Partly Paid,Overdue
+C0426,Rahul Chavan,Individual,Nashik,INV00426,2025-11-26,2025-12-26,Municipal Tax,3,2173.68,6938.39,1675.62,5262.77,Partly Paid,Overdue
+C0427,Sameer Shah,Business,Nagpur,INV00427,2026-05-05,2026-06-04,Water Service,5,270.37,1595.18,551.9,1043.28,Partly Paid,Overdue
+C0428,Isha Nair,Individual,Hyderabad,INV00428,2025-06-07,2025-07-07,Municipal Tax,3,6194.81,21929.63,21929.63,0.0,Paid,Paid
+C0429,Sameer Shah,Business,Nashik,INV00429,2026-04-17,2026-05-17,Customer Support Plan,4,960.59,4533.98,4533.98,0.0,Paid,Paid
+C0430,Nikhil Iyer,Business,Pune,INV00430,2026-08-05,2026-09-04,Water Service,1,1952.73,2187.06,2187.06,0.0,Paid,Paid
+C0431,Meera Pawar,Government,Delhi,INV00431,2025-08-05,2025-09-04,Customer Support Plan,1,511.45,544.19,544.19,0.0,Paid,Paid
+C0432,Rahul Khan,Individual,Nashik,INV00432,2025-06-30,2025-07-30,Municipal Tax,1,5709.03,6736.66,0.0,6736.66,Unpaid,Overdue
+C0433,Aarav Khan,Government,Bengaluru,INV00433,2025-01-07,2025-02-06,Banking Service Fee,5,776.77,4078.04,0.0,4078.04,Unpaid,Overdue
+C0434,Pooja Sharma,Government,Pune,INV00434,2026-03-20,2026-04-19,Healthcare Plan,2,6482.82,14521.52,0.0,14521.52,Unpaid,Overdue
+C0435,Aditi Chavan,Business,Delhi,INV00435,2025-01-07,2025-02-06,Business Utility Plan,1,5242.39,6186.02,6186.02,0.0,Paid,Paid
+C0436,Ananya Chavan,Individual,Nagpur,INV00436,2025-05-08,2025-06-07,Municipal Tax,1,1989.9,2228.69,0.0,2228.69,Unpaid,Overdue
+C0437,Aditi Reddy,Government,Delhi,INV00437,2025-09-29,2025-10-29,Healthcare Plan,3,7991.4,26851.1,26851.1,0.0,Paid,Paid
+C0438,Neha Reddy,Government,Bengaluru,INV00438,2025-01-06,2025-02-05,Banking Service Fee,2,2112.79,4736.87,4736.87,0.0,Paid,Paid
+C0439,Neha Sharma,Business,Pune,INV00439,2025-02-25,2025-03-27,Business Utility Plan,5,4356.35,24395.56,24395.56,0.0,Paid,Paid
+C0440,Isha Deshmukh,Government,Pune,INV00440,2026-01-31,2026-03-02,Healthcare Plan,1,4690.29,5095.53,5095.53,0.0,Paid,Paid
+C0441,Arjun Gupta,Individual,Nashik,INV00441,2026-08-21,2026-09-20,Electricity Service,1,3803.13,4259.51,2416.42,1843.09,Partly Paid,Overdue
+C0442,Vivaan Singh,Individual,Hyderabad,INV00442,2026-08-08,2026-09-07,Water Service,4,431.26,1974.48,723.26,1251.22,Partly Paid,Overdue
+C0443,Aarav Chavan,Business,Hyderabad,INV00443,2025-02-11,2025-03-13,Insurance Premium,2,2256.5,4596.49,3092.78,1503.71,Partly Paid,Overdue
+C0444,Dev Shah,Government,Delhi,INV00444,2026-01-26,2026-02-25,Healthcare Plan,2,3156.1,6716.18,2728.72,3987.46,Partly Paid,Overdue
+C0445,Priya Pawar,Government,Chennai,INV00445,2025-04-03,2025-05-03,Municipal Tax,1,3988.43,4467.04,4467.04,0.0,Paid,Paid
+C0446,Neha Kulkarni,Individual,Chennai,INV00446,2026-01-15,2026-02-14,Water Service,4,1581.35,7084.45,1888.74,5195.71,Partly Paid,Overdue
+C0447,Aditi Sharma,Business,Hyderabad,INV00447,2026-09-25,2026-10-25,Water Service,5,1399.03,7344.91,5814.69,1530.22,Partly Paid,Overdue
+C0448,Aditi More,Business,Chennai,INV00448,2026-07-08,2026-08-07,Banking Service Fee,4,2423.24,11437.69,11437.69,0.0,Paid,Paid
+C0449,Karan Deshmukh,Business,Mumbai,INV00449,2025-09-17,2025-10-17,Customer Support Plan,1,1193.22,1336.41,1336.41,0.0,Paid,Paid
+C0450,Neha Singh,Individual,Delhi,INV00450,2025-12-16,2026-01-15,Municipal Tax,1,1447.9,1444.28,0.0,1444.28,Unpaid,Overdue
+C0451,Sana Patil,Government,Pune,INV00451,2025-11-05,2025-12-05,Insurance Premium,1,1658.67,1741.6,637.31,1104.29,Partly Paid,Overdue
+C0452,Diya Deshmukh,Government,Nashik,INV00452,2025-09-21,2025-10-21,Electricity Service,5,3245.92,19150.93,19150.93,0.0,Paid,Paid
+C0453,Karan Joshi,Individual,Nashik,INV00453,2025-06-03,2025-07-03,Electricity Service,5,4020.86,23723.07,15779.72,7943.35,Partly Paid,Overdue
+C0454,Tara Patil,Individual,Hyderabad,INV00454,2025-09-30,2025-10-30,Banking Service Fee,4,1863.73,8349.51,8349.51,0.0,Paid,Paid
+C0455,Kabir Reddy,Business,Nashik,INV00455,2025-08-17,2025-09-16,Banking Service Fee,1,1888.38,1883.66,0.0,1883.66,Unpaid,Overdue
+C0456,Sameer Singh,Government,Nagpur,INV00456,2025-08-02,2025-09-01,Customer Support Plan,1,801.6,945.89,0.0,945.89,Unpaid,Overdue
+C0457,Rohan Kulkarni,Individual,Nagpur,INV00457,2025-03-06,2025-04-05,Insurance Premium,2,3511.01,7151.93,7151.93,0.0,Paid,Paid
+C0458,Priya Chavan,Individual,Nagpur,INV00458,2025-02-18,2025-03-20,Water Service,1,1219.72,1366.09,1366.09,0.0,Paid,Paid
+C0459,Sameer Iyer,Government,Nashik,INV00459,2025-08-17,2025-09-16,Water Service,4,1907.05,8731.23,8731.23,0.0,Paid,Paid
+C0460,Diya Patil,Government,Delhi,INV00460,2025-07-18,2025-08-17,Customer Support Plan,5,423.87,2225.32,0.0,2225.32,Unpaid,Overdue
+C0461,Karan Shah,Government,Chennai,INV00461,2026-07-23,2026-08-22,Business Utility Plan,1,9305.1,10421.71,2961.56,7460.15,Partly Paid,Overdue
+C0462,Tara Kulkarni,Individual,Chennai,INV00462,2025-07-22,2025-08-21,Insurance Premium,1,4588.56,5139.19,0.0,5139.19,Unpaid,Overdue
+C0463,Ananya Mehta,Business,Nagpur,INV00463,2025-03-05,2025-04-04,Business Utility Plan,2,7541.72,16908.54,12549.64,4358.9,Partly Paid,Overdue
+C0464,Priya Chavan,Business,Pune,INV00464,2026-03-26,2026-04-25,Healthcare Plan,1,5360.49,5628.51,5628.51,0.0,Paid,Paid
+C0465,Aarav More,Business,Chennai,INV00465,2025-05-11,2025-06-10,Banking Service Fee,5,1480.41,7772.15,7772.15,0.0,Paid,Paid
+C0466,Nikhil Reddy,Individual,Nashik,INV00466,2025-11-22,2025-12-22,Customer Support Plan,3,1022.16,3262.74,3262.74,0.0,Paid,Paid
+C0467,Aditi Pawar,Government,Chennai,INV00467,2026-09-02,2026-10-02,Customer Support Plan,1,1505.63,1501.87,1501.87,0.0,Paid,Paid
+C0468,Rohan Khan,Individual,Nagpur,INV00468,2026-05-11,2026-06-10,Insurance Premium,1,11492.44,12067.06,9454.17,2612.89,Partly Paid,Overdue
+C0469,Karan Nair,Individual,Nagpur,INV00469,2025-08-04,2025-09-03,Banking Service Fee,1,2262.04,2535.75,0.0,2535.75,Unpaid,Overdue
+C0470,Priya More,Business,Delhi,INV00470,2026-01-05,2026-02-04,Insurance Premium,1,1839.22,1931.18,1931.18,0.0,Paid,Paid
+C0471,Isha Pawar,Government,Hyderabad,INV00471,2025-09-04,2025-10-04,Insurance Premium,1,5590.37,6261.21,6261.21,0.0,Paid,Paid
+C0472,Kabir Kulkarni,Business,Nagpur,INV00472,2026-04-07,2026-05-07,Electricity Service,1,1707.59,1912.5,1912.5,0.0,Paid,Paid
+C0473,Ananya Deshmukh,Business,Hyderabad,INV00473,2025-07-07,2025-08-06,Customer Support Plan,3,1642.07,5172.52,5172.52,0.0,Paid,Paid
+C0474,Aditi Sharma,Government,Pune,INV00474,2025-11-30,2025-12-30,Water Service,5,1075.91,6030.47,1280.67,4749.8,Partly Paid,Overdue
+C0475,Rohan Deshmukh,Government,Hyderabad,INV00475,2025-04-04,2025-05-04,Healthcare Plan,3,4001.85,13741.55,13741.55,0.0,Paid,Paid
+C0476,Kabir Deshmukh,Business,Hyderabad,INV00476,2026-09-10,2026-10-10,Electricity Service,5,1170.65,6227.86,6227.86,0.0,Paid,Paid
+C0477,Arjun Shah,Business,Pune,INV00477,2025-04-21,2025-05-21,Business Utility Plan,4,6933.39,31061.59,0.0,31061.59,Unpaid,Overdue
+C0478,Ananya Joshi,Business,Nashik,INV00478,2026-04-24,2026-05-24,Electricity Service,3,2388.01,8023.71,8023.71,0.0,Paid,Paid
+C0479,Diya Mehta,Individual,Nashik,INV00479,2026-04-04,2026-05-04,Customer Support Plan,5,621.03,3664.08,2828.87,835.21,Partly Paid,Overdue
+C0480,Sana Chavan,Government,Bengaluru,INV00480,2026-09-11,2026-10-11,Insurance Premium,2,2166.88,4550.45,0.0,4550.45,Unpaid,Overdue
+C0481,Meera Shah,Individual,Delhi,INV00481,2025-12-28,2026-01-27,Business Utility Plan,1,5086.63,6002.22,0.0,6002.22,Unpaid,Overdue
+C0482,Rahul Reddy,Individual,Chennai,INV00482,2025-12-01,2025-12-31,Business Utility Plan,1,9771.92,11530.87,0.0,11530.87,Unpaid,Overdue
+C0483,Karan Pawar,Individual,Nagpur,INV00483,2026-04-12,2026-05-12,Banking Service Fee,2,1032.19,2167.6,2167.6,0.0,Paid,Paid
+C0484,Pooja Patil,Individual,Pune,INV00484,2026-05-21,2026-06-20,Banking Service Fee,4,1164.74,5222.69,3397.17,1825.52,Partly Paid,Overdue
+C0485,Priya Deshmukh,Individual,Chennai,INV00485,2026-07-29,2026-08-28,Electricity Service,4,1481.54,6035.8,6035.8,0.0,Paid,Paid
+C0486,Diya Sharma,Business,Nashik,INV00486,2025-01-18,2025-02-17,Electricity Service,5,2872.92,16950.23,5682.12,11268.11,Partly Paid,Overdue
+C0487,Nikhil More,Individual,Hyderabad,INV00487,2025-07-12,2025-08-11,Electricity Service,5,3802.95,19965.49,19965.49,0.0,Paid,Paid
+C0488,Isha Nair,Business,Nagpur,INV00488,2025-03-17,2025-04-16,Municipal Tax,2,1621.76,3827.35,784.74,3042.61,Partly Paid,Overdue
+C0489,Dev Iyer,Government,Delhi,INV00489,2025-11-02,2025-12-02,Electricity Service,2,1670.19,3941.65,3941.65,0.0,Paid,Paid
+C0490,Tara Singh,Individual,Mumbai,INV00490,2025-08-18,2025-09-17,Banking Service Fee,1,336.29,384.92,384.92,0.0,Paid,Paid
+C0491,Arjun Shah,Individual,Pune,INV00491,2026-07-17,2026-08-16,Banking Service Fee,1,1318.2,1477.7,1477.7,0.0,Paid,Paid
+C0492,Tara Pawar,Individual,Nagpur,INV00492,2025-05-02,2025-06-01,Municipal Tax,1,878.1,953.97,667.45,286.52,Partly Paid,Overdue
+C0493,Sameer Gupta,Individual,Delhi,INV00493,2025-08-17,2025-09-16,Insurance Premium,1,7870.66,9287.38,9287.38,0.0,Paid,Paid
+C0494,Isha Joshi,Business,Pune,INV00494,2026-01-02,2026-02-01,Customer Support Plan,1,1294.84,1450.22,0.0,1450.22,Unpaid,Overdue
+C0495,Pooja Nair,Individual,Pune,INV00495,2026-02-01,2026-03-03,Insurance Premium,2,10779.15,23420.94,23420.94,0.0,Paid,Paid
+C0496,Pooja Gupta,Business,Hyderabad,INV00496,2025-10-08,2025-11-07,Water Service,5,1571.61,8360.97,8360.97,0.0,Paid,Paid
+C0497,Rahul Patil,Government,Mumbai,INV00497,2026-03-09,2026-04-08,Electricity Service,4,1790.23,8196.39,8196.39,0.0,Paid,Paid
+C0498,Kabir Reddy,Individual,Bengaluru,INV00498,2025-02-14,2025-03-16,Insurance Premium,4,10049.5,40941.66,40941.66,0.0,Paid,Paid
+C0499,Ananya Patil,Business,Nagpur,INV00499,2026-06-06,2026-07-06,Insurance Premium,1,2100.63,2478.74,2478.74,0.0,Paid,Paid
+C0500,Diya Gupta,Government,Pune,INV00500,2026-05-16,2026-06-15,Customer Support Plan,1,890.88,997.79,997.79,0.0,Paid,Paid
